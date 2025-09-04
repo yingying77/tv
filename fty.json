@@ -557,6 +557,20 @@
       "changeable": 0
     },
     {
+      "key": "花花",
+      "name": "📚成人|花花",
+      "type": 3,
+      "api": "./lib/drpy2.min.js",
+      "ext": "./lib/花姐影院.js",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0
+    },
+    {
       "key": "少儿教育",
       "name": "📚少儿┃教育",
       "type": 3,
